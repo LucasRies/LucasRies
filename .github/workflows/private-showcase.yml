@@ -1,4 +1,4 @@
-name: Atualizar cards dos projetos privados
+name: Refresh private project cards
 
 on:
   schedule:
@@ -18,13 +18,13 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Gerar cards a partir dos repos privados
+      - name: Generate cards from private repositories
         env:
           GH_TOKEN: ${{ secrets.PRIVATE_SHOWCASE_TOKEN }}
         run: node scripts/generate-cards.mjs
 
-      - name: Commitar apenas os SVGs quando houver mudança
+      - name: Commit updated SVGs only
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: atualizar cards dos projetos privados"
+          commit_message: "chore: refresh private project cards"
           file_pattern: "assets/*.svg"

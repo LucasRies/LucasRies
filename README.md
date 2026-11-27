@@ -2,25 +2,25 @@
 
 # Lucas Ries 👋
 
-**Engenheiro de Software Full Stack Pleno**
+**Full Stack Software Engineer**
 
-PHP · Laravel · React · TypeScript · IA aplicada · Spec-Driven Development
+PHP · Laravel · React · TypeScript · Applied AI · Spec-Driven Development
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-ries/)
-[![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasriespereira@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasriespereira@gmail.com)
 
 </div>
 
 > Software engineer with 6+ years in tech and 4+ years building complete web products. I turn business requirements into secure, testable systems — specs first, AI-assisted execution, human review always. Based in Santa Catarina, Brazil. Open to opportunities.
 
-## O que eu faço
+## What I do
 
-- Conduzo produtos web ponta a ponta: modelagem relacional, arquitetura, APIs, autenticação/RBAC, front-end, testes e deploy.
-- Escrevo a especificação antes do código (**Spec-Driven Development**) e uso IA (Claude Code, Codex, OpenCode, MCP) como parte do processo — com escopo, permissões, logs e revisão humana.
-- Trato qualidade como requisito: testes unitários, de integração e E2E com Playwright, lint, type-check, code review, acessibilidade e critérios de aceite explícitos.
-- Transito entre stacks modernas e legadas: Laravel/React/TypeScript, Angular, Python/Django, Java, ADVPL e TOTVS Protheus, SQL Server/Oracle.
+- Own web products end to end: relational modeling, architecture, APIs, authentication/RBAC, front end, testing and deployment.
+- Write the specification before the code (**Spec-Driven Development**) and use AI (Claude Code, Codex, OpenCode, MCP) as part of the engineering process — with scoped permissions, logs and human review.
+- Treat quality as a requirement: unit, integration and E2E tests with Playwright, linting, type checking, code review, accessibility and explicit acceptance criteria.
+- Work comfortably across modern and legacy stacks: Laravel/React/TypeScript, Angular, Python/Django, Java, ADVPL and TOTVS Protheus, SQL Server/Oracle.
 
-## Stack principal
+## Core stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -43,29 +43,29 @@ PHP · Laravel · React · TypeScript · IA aplicada · Spec-Driven Development
 ![OpenCode](https://img.shields.io/badge/OpenCode-111827?style=for-the-badge&logo=terminal&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-6D28D9?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
-## Projetos em destaque
+## Featured projects
 
-Os cards abaixo são gerados automaticamente a partir dos repositórios privados. O código-fonte permanece privado; os links levam a case studies públicos com arquitetura, decisões e evidências.
+The cards below are generated automatically from private repositories. The source code stays private; the links lead to public case studies with architecture, decisions and evidence.
 
 | [Kontabil — case study →](https://github.com/LucasRies/showcase-kontabil) | [Ink Sara Deyse — case study →](https://github.com/LucasRies/showcase-ink-sara-deyse) |
 |:---:|:---:|
-| <img src="assets/kontabil.svg" width="100%" alt="Kontabil: plataforma de gestão contábil"> | <img src="assets/ink-sara-deyse.svg" width="100%" alt="Ink Sara Deyse: gestão de estúdio de tatuagem"> |
+| <img src="assets/kontabil.svg" width="100%" alt="Kontabil: accounting management platform"> | <img src="assets/ink-sara-deyse.svg" width="100%" alt="Ink Sara Deyse: tattoo studio management PWA"> |
 
-### Outros projetos públicos
+### Other public projects
 
-- [ueek-maps](https://github.com/LucasRies/ueek-maps) — visualização geoespacial com Angular, TypeScript e OpenLayers (UEEK).
-- [tribunal-nano-causas-analise](https://github.com/LucasRies/tribunal-nano-causas-analise) — reconstrução e análise de ~583 mil mensagens com pipelines e digests.
-- [test-lp-ia-tailwind](https://github.com/LucasRies/test-lp-ia-tailwind) — experimento de landing page com Tailwind e fluxo assistido por IA.
+- [ueek-maps](https://github.com/LucasRies/ueek-maps) — interactive geospatial visualization with Angular, TypeScript and OpenLayers (UEEK).
+- [tribunal-nano-causas-analise](https://github.com/LucasRies/tribunal-nano-causas-analise) — reconstruction and analysis of ~583k messages with pipelines and digests.
+- [test-lp-ia-tailwind](https://github.com/LucasRies/test-lp-ia-tailwind) — landing page experiment with Tailwind and an AI-assisted workflow.
 
-## Como eu trabalho
+## How I work
 
-1. **Contexto antes de código:** requisitos, regras de negócio, arquitetura, tarefas e critérios de aceite são escritos primeiro.
-2. **IA com cerca:** agentes conectados a repositórios e serviços via MCP, com permissões mínimas, validação de entradas/saídas e revisão humana.
-3. **Entrega reproduzível:** CI com lint, type-check, build, auditoria de dependências e testes automatizados em cada mudança.
-4. **Acessibilidade e performance como parte do definition of done**, não como ajuste final.
+1. **Context before code:** requirements, business rules, architecture, tasks and acceptance criteria are written first.
+2. **AI with guardrails:** agents connected to repositories and services through MCP, with least-privilege permissions, input/output validation and human review.
+3. **Reproducible delivery:** CI runs linting, type checks, builds, dependency audits and automated tests on every change.
+4. **Accessibility and performance are part of the definition of done**, not a final polish pass.
 
-## Contato
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/lucas-ries/)
 - [lucasriespereira@gmail.com](mailto:lucasriespereira@gmail.com)
-- Florianópolis / São José — SC, Brasil
+- Florianópolis / São José — SC, Brazil

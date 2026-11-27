@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Gera cards SVG dos projetos privados para o README do perfil.
-// Em Actions: usa GH_TOKEN (PAT fine-grained). Localmente: usa `gh api` (CLI autenticada).
-// Sem nenhum dos dois: usa os dados estáticos abaixo, para o workflow nunca quebrar.
+// Generates SVG cards for the private projects shown in the profile README.
+// In Actions: reads GH_TOKEN (fine-grained PAT). Locally: uses the authenticated `gh` CLI.
+// With neither available it falls back to static data, so the workflow never fails.
 
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -16,20 +16,20 @@ const PROJECTS = [
     repo: 'LucasRies/kontabil',
     name: 'Kontabil',
     file: 'kontabil.svg',
-    label: 'GESTÃO CONTÁBIL',
+    label: 'ACCOUNTING PLATFORM',
+    description:
+      'Management platform for accounting and condominium firms: clients, documents, deadlines, billing and reports.',
     stack: ['Laravel 13', 'Inertia 3', 'React 19', 'Pest', 'Playwright'],
-    fallback:
-      'Plataforma de gestão para escritórios contábeis e condominiais: clientes, documentos, obrigações, faturamento e relatórios.',
     link: 'https://github.com/LucasRies/showcase-kontabil',
   },
   {
     repo: 'LucasRies/ink-sara-deyse',
     name: 'Ink Sara Deyse',
     file: 'ink-sara-deyse.svg',
-    label: 'ESTÚDIO DE TATUAGEM',
+    label: 'TATTOO STUDIO PWA',
+    description:
+      'Tattoo studio management: appointments, clients, stock, recipes and cash flow in a progressive web app.',
     stack: ['React 19', 'TypeScript', 'Firebase', 'PWA', 'Tailwind 4'],
-    fallback:
-      'Gestão completa de estúdio de tatuagem: agenda, clientes, estoque, receitas e fluxo financeiro em um PWA.',
     link: 'https://github.com/LucasRies/showcase-ink-sara-deyse',
   },
 ];
@@ -80,7 +80,7 @@ function fetchRepo(repo) {
     });
     return Promise.resolve(JSON.parse(out));
   } catch (error) {
-    console.warn(`[aviso] sem acesso a ${repo} (${error.message}). Usando dados estáticos.`);
+    console.warn(`[warn] no access to ${repo} (${error.message}). Using static data.`);
     return Promise.resolve(null);
   }
 }
@@ -90,10 +90,10 @@ function formatDate(value) {
   const date = new Date(value);
   return Number.isNaN(date.getTime())
     ? '—'
-    : date.toLocaleDateString('pt-BR', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+    : date.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 
-function chip(text, x, index) {
+function chip(text, x) {
   const width = Math.max(56, text.length * 6.6 + 16);
   return `<g transform="translate(${x},0)">
     <rect width="${width}" height="24" rx="12" fill="#1f2430" stroke="#394154"/>
@@ -102,8 +102,7 @@ function chip(text, x, index) {
 }
 
 function card(project, data) {
-  const description = data?.description || project.fallback;
-  const lines = wrap(description, 62);
+  const lines = wrap(project.description, 62);
   const descriptionSvg = lines
     .map(
       (line, i) =>
@@ -114,17 +113,16 @@ function card(project, data) {
   let x = 26;
   const chips = project.stack
     .map((item) => {
-      const width = Math.max(56, item.length * 6.6 + 16);
-      const result = chip(item, x, 0);
-      x += width + 8;
+      const result = chip(item, x);
+      x += Math.max(56, item.length * 6.6 + 16) + 8;
       return result;
     })
     .join('\n');
 
   const meta = [
-    data?.language ? esc(data.language) : 'Privado',
-    `atualizado ${formatDate(data?.pushed_at)}`,
-    data?.size ? `${data.size} KB` : 'código privado',
+    data?.language ? esc(data.language) : 'Private',
+    `updated ${formatDate(data?.pushed_at)}`,
+    data?.size ? `${data.size} KB` : 'private repo',
   ].join('  ·  ');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="470" height="186" viewBox="0 0 470 186" role="img" aria-label="${esc(project.name)}">
@@ -136,7 +134,7 @@ function card(project, data) {
   </defs>
   <rect x="1" y="1" width="468" height="184" rx="14" fill="url(#bg)" stroke="#394154"/>
   <rect x="26" y="22" width="72" height="20" rx="10" fill="#6d28d9" fill-opacity="0.22" stroke="#a78bfa"/>
-  <text x="62" y="36" fill="#c4b5fd" font-size="10" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" letter-spacing="1">PRIVADO</text>
+  <text x="62" y="36" fill="#c4b5fd" font-size="10" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" letter-spacing="1">PRIVATE</text>
   <text x="110" y="37" fill="#f8fafc" font-size="19" font-weight="600" font-family="Segoe UI, Arial, sans-serif">${esc(project.name)}</text>
   ${descriptionSvg}
   <g transform="translate(0,150)">${chips}</g>
@@ -153,7 +151,7 @@ async function main() {
     try {
       data = await fetchRepo(project.repo);
     } catch (error) {
-      console.warn(`[aviso] falha ao ler ${project.repo}: ${error.message}. Usando dados estáticos.`);
+      console.warn(`[warn] failed to read ${project.repo}: ${error.message}. Using static data.`);
     }
     const svg = card(project, data);
     writeFileSync(join(ASSETS, project.file), svg, 'utf8');
