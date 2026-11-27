@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lucas Ries 👋
+# Lucas Ries
 
 **Full Stack Software Engineer**
 
