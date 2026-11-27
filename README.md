@@ -81,7 +81,7 @@ The cards below are generated automatically from private repositories. The sourc
 
 | [Kontabil — case study →](https://github.com/LucasRies/showcase-kontabil) | [Ink Sara Deyse — case study →](https://github.com/LucasRies/showcase-ink-sara-deyse) |
 |:---:|:---:|
-| <img src="assets/kontabil-card.svg" width="100%" alt="Kontabil: accounting management platform"> | <img src="assets/ink-card.svg" width="100%" alt="Ink Sara Deyse: tattoo studio management PWA"> |
+| <img src="assets/kontabil-card-v2.svg" width="100%" alt="Kontabil: accounting management platform"> | <img src="assets/ink-card-v2.svg" width="100%" alt="Ink Sara Deyse: tattoo studio management PWA"> |
 
 ### Other public projects
 

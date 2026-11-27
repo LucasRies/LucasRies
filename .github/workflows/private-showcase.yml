@@ -25,4 +25,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh project cards"
-          file_pattern: "assets/kontabil-card.svg assets/ink-card.svg"
+          file_pattern: "assets/kontabil-card-v2.svg assets/ink-card-v2.svg"
