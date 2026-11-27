@@ -14,17 +14,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: "24"
+          python-version: "3.12"
 
-      - name: Generate cards from private repositories
-        env:
-          GH_TOKEN: ${{ secrets.PRIVATE_SHOWCASE_TOKEN }}
-        run: node scripts/generate-cards.mjs
+      - name: Generate project cards
+        run: python generate_cards.py
 
-      - name: Commit updated SVGs only
+      - name: Commit updated cards only
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: refresh private project cards"
-          file_pattern: "assets/*.svg"
+          commit_message: "chore: refresh project cards"
+          file_pattern: "assets/kontabil.svg assets/ink-sara-deyse.svg"
