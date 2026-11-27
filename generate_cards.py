@@ -10,7 +10,7 @@ W, H, PAD = 440, 244, 24
 
 PROJECTS = [
     {
-        "file": "kontabil.svg", "name": "Kontabil", "letter": "K",
+        "file": "kontabil-card.svg", "name": "Kontabil", "letter": "K",
         "tagline": "Accounting & condominium SaaS",
         "desc": ["Management platform for accounting and",
                  "condominium firms: clients, documents,",
@@ -20,7 +20,7 @@ PROJECTS = [
         "c1": "#58a6ff", "c2": "#8b5cf6",
     },
     {
-        "file": "ink-sara-deyse.svg", "name": "Ink Sara Deyse", "letter": "I",
+        "file": "ink-card.svg", "name": "Ink Sara Deyse", "letter": "I",
         "tagline": "Tattoo studio management PWA",
         "desc": ["Tattoo studio management: appointments,",
                  "clients, stock, recipes and cash flow in a",
