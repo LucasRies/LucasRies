@@ -4,21 +4,31 @@
 
 **Full Stack Software Engineer**
 
-PHP · Laravel · React · TypeScript · Applied AI · Spec-Driven Development
+PHP · Laravel · React · TypeScript · AI-assisted development
 
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/lucas-ries/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasriespereira@gmail.com)
 
 </div>
 
-> Software engineer with 6+ years in tech and 4+ years building complete web products. I turn business requirements into secure, testable systems — specs first, AI-assisted execution, human review always. Based in Santa Catarina, Brazil. Open to opportunities.
+I build complete web products, from specification and architecture to tested, production-ready code. Specs first, AI-assisted execution, human review always. 6+ years in tech, 4+ building software. Currently at UEEK (remote). Based in São José, SC, Brazil. Open to opportunities.
 
-## What I do
+---
 
-- Own web products end to end: relational modeling, architecture, APIs, authentication/RBAC, front end, testing and deployment.
-- Write the specification before the code (**Spec-Driven Development**) and use AI (Claude Code, Codex, OpenCode, MCP) as part of the engineering process — with scoped permissions, logs and human review.
-- Treat quality as a requirement: unit, integration and E2E tests with Playwright, linting, type checking, code review, accessibility and explicit acceptance criteria.
-- Work comfortably across modern and legacy stacks: Laravel/React/TypeScript, Angular, Python/Django, Java, ADVPL and TOTVS Protheus, SQL Server/Oracle.
+## Featured projects
+
+Production-grade products built end to end. The source code is private; each card opens a public case study with architecture, decisions and evidence.
+
+<p align="center">
+  <a href="https://github.com/LucasRies/showcase-kontabil">
+    <img src="assets/kontabil-card-v2.svg" width="49%" alt="Kontabil: management platform for accounting and condominium firms. Laravel, Inertia, React, Pest, Playwright." />
+  </a>
+  <a href="https://github.com/LucasRies/showcase-ink-sara-deyse">
+    <img src="assets/ink-card-v2.svg" width="49%" alt="Ink Sara Deyse: tattoo studio management PWA. React, TypeScript, Firebase, PWA, Tailwind." />
+  </a>
+</p>
+
+---
 
 ## Stack & tooling
 
@@ -75,29 +85,25 @@ PHP · Laravel · React · TypeScript · Applied AI · Spec-Driven Development
 ![Playwright](assets/badges/playwright.svg)
 ![Pest](https://img.shields.io/badge/Pest-EA7AAA?style=for-the-badge&logo=php&logoColor=white)
 
-## Featured projects
+---
 
-The cards below are generated automatically from private repositories. The source code stays private; the links lead to public case studies with architecture, decisions and evidence.
+## How I build
 
-| [Kontabil — case study →](https://github.com/LucasRies/showcase-kontabil) | [Ink Sara Deyse — case study →](https://github.com/LucasRies/showcase-ink-sara-deyse) |
-|:---:|:---:|
-| <img src="assets/kontabil-card-v2.svg" width="100%" alt="Kontabil: accounting management platform"> | <img src="assets/ink-card-v2.svg" width="100%" alt="Ink Sara Deyse: tattoo studio management PWA"> |
+1. **Context before code.** Requirements, business rules, architecture, tasks and acceptance criteria come first (Spec-Driven Development).
+2. **AI with guardrails.** Claude Code, Codex and OpenCode connected to repositories and services through MCP, with scoped permissions, input/output validation, logs and human review.
+3. **Quality as a requirement.** Unit, integration and E2E tests (Pest, Playwright), linting, type checking, code review and explicit acceptance criteria on every change.
+4. **Range across stacks.** Laravel/React/TypeScript day to day, plus Angular, Python/Django, Java, geospatial interfaces (OpenLayers, GeoServer, Sentinel-2/STAC) and the TOTVS Protheus ERP ecosystem (ADVPL, SQL, Oracle).
 
-### Other public projects
+---
+
+## More public work
 
 - [ueek-maps](https://github.com/LucasRies/ueek-maps) — interactive geospatial visualization with Angular, TypeScript and OpenLayers (UEEK).
 - [tribunal-nano-causas-analise](https://github.com/LucasRies/tribunal-nano-causas-analise) — reconstruction and analysis of ~583k messages with pipelines and digests.
 - [test-lp-ia-tailwind](https://github.com/LucasRies/test-lp-ia-tailwind) — landing page experiment with Tailwind and an AI-assisted workflow.
 
-## How I work
-
-1. **Context before code:** requirements, business rules, architecture, tasks and acceptance criteria are written first.
-2. **AI with guardrails:** agents connected to repositories and services through MCP, with least-privilege permissions, input/output validation and human review.
-3. **Reproducible delivery:** CI runs linting, type checks, builds, dependency audits and automated tests on every change.
-4. **Accessibility and performance are part of the definition of done**, not a final polish pass.
-
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/lucas-ries/)
 - [lucasriespereira@gmail.com](mailto:lucasriespereira@gmail.com)
-- Florianópolis / São José — SC, Brazil
+- São José, SC, Brazil
