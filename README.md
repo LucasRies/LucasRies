@@ -1,33 +1,71 @@
-## 🔴 Hello, I'am Lucas Ries 👋
+<div align="center">
 
-- 🔭 A curious and passionate Programmer
-- 🌱 Currently learning Python and Django
+# Lucas Ries 👋
 
-## 🛠️ My Skills 
+**Engenheiro de Software Full Stack Pleno**
 
-#### 💻 Main Stack:
+PHP · Laravel · React · TypeScript · IA aplicada · Spec-Driven Development
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-ries/)
+[![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasriespereira@gmail.com)
 
-![ANGULAR](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![react](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![node](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) 
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
+</div>
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+> Software engineer with 6+ years in tech and 4+ years building complete web products. I turn business requirements into secure, testable systems — specs first, AI-assisted execution, human review always. Based in Santa Catarina, Brazil. Open to opportunities.
 
-#### 👨‍💻 Secondary Stack:
+## O que eu faço
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)&nbsp;
+- Conduzo produtos web ponta a ponta: modelagem relacional, arquitetura, APIs, autenticação/RBAC, front-end, testes e deploy.
+- Escrevo a especificação antes do código (**Spec-Driven Development**) e uso IA (Claude Code, Codex, OpenCode, MCP) como parte do processo — com escopo, permissões, logs e revisão humana.
+- Trato qualidade como requisito: testes unitários, de integração e E2E com Playwright, lint, type-check, code review, acessibilidade e critérios de aceite explícitos.
+- Transito entre stacks modernas e legadas: Laravel/React/TypeScript, Angular, Python/Django, Java, ADVPL e TOTVS Protheus, SQL Server/Oracle.
 
-#### 👾 Databases:
+## Stack principal
 
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-![Postgresql](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9563BA?style=for-the-badge&logo=inertia&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-## 📈 Stats:
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRies&layout=compact)
+![Playwright](https://img.shields.io/badge/Playwright-45BA4B?style=for-the-badge&logo=playwright&logoColor=white)
+![Pest](https://img.shields.io/badge/Pest-EA7AAA?style=for-the-badge&logo=pest&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-111827?style=for-the-badge&logo=terminal&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6D28D9?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
-## 🤓 Lets get connected
+## Projetos em destaque
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://github.com/LucasRies) [![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](lucasriespereira@gmail.com)
+Os cards abaixo são gerados automaticamente a partir dos repositórios privados. O código-fonte permanece privado; os links levam a case studies públicos com arquitetura, decisões e evidências.
+
+| [Kontabil — case study →](https://github.com/LucasRies/showcase-kontabil) | [Ink Sara Deyse — case study →](https://github.com/LucasRies/showcase-ink-sara-deyse) |
+|:---:|:---:|
+| <img src="assets/kontabil.svg" width="100%" alt="Kontabil: plataforma de gestão contábil"> | <img src="assets/ink-sara-deyse.svg" width="100%" alt="Ink Sara Deyse: gestão de estúdio de tatuagem"> |
+
+### Outros projetos públicos
+
+- [ueek-maps](https://github.com/LucasRies/ueek-maps) — visualização geoespacial com Angular, TypeScript e OpenLayers (UEEK).
+- [tribunal-nano-causas-analise](https://github.com/LucasRies/tribunal-nano-causas-analise) — reconstrução e análise de ~583 mil mensagens com pipelines e digests.
+- [test-lp-ia-tailwind](https://github.com/LucasRies/test-lp-ia-tailwind) — experimento de landing page com Tailwind e fluxo assistido por IA.
+
+## Como eu trabalho
+
+1. **Contexto antes de código:** requisitos, regras de negócio, arquitetura, tarefas e critérios de aceite são escritos primeiro.
+2. **IA com cerca:** agentes conectados a repositórios e serviços via MCP, com permissões mínimas, validação de entradas/saídas e revisão humana.
+3. **Entrega reproduzível:** CI com lint, type-check, build, auditoria de dependências e testes automatizados em cada mudança.
+4. **Acessibilidade e performance como parte do definition of done**, não como ajuste final.
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/lucas-ries/)
+- [lucasriespereira@gmail.com](mailto:lucasriespereira@gmail.com)
+- Florianópolis / São José — SC, Brasil

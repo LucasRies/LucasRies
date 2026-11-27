@@ -1,0 +1,30 @@
+name: Atualizar cards dos projetos privados
+
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Gerar cards a partir dos repos privados
+        env:
+          GH_TOKEN: ${{ secrets.PRIVATE_SHOWCASE_TOKEN }}
+        run: node scripts/generate-cards.mjs
+
+      - name: Commitar apenas os SVGs quando houver mudança
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: atualizar cards dos projetos privados"
+          file_pattern: "assets/*.svg"
